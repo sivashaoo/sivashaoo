@@ -1,14 +1,12 @@
-# Sivasahoo.N
-### Electrical & Electronics Engineering | Embedded Systems · IoT · Automation
+<p align="center"><img src="./assets/terminal-profile.svg" alt="Sivasahoo.N — Electrical and Electronics Engineering, embedded systems and IoT technical profile" width="850"></p>
+
+## GitHub statistics
 
 <p align="center">
-<img src="https://img.shields.io/badge/ESP32-Embedded-16875d?style=flat-square&logo=espressif" alt="ESP32">
-<img src="https://img.shields.io/badge/Arduino-Firmware-16875d?style=flat-square&logo=arduino" alt="Arduino">
-<img src="https://img.shields.io/badge/C%2FC%2B%2B-Programming-16875d?style=flat-square" alt="C and C++">
-<img src="https://img.shields.io/badge/MATLAB-Simulink-16875d?style=flat-square" alt="MATLAB">
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sivashaoo&amp;layout=compact&amp;bg_color=0d1117&amp;title_color=56d364&amp;text_color=e6edf3&amp;border_color=30363d" alt="Most used languages">
+<img width="48%" src="https://streak-stats.demolab.com/?user=sivashaoo&amp;background=0d1117&amp;border=30363d&amp;ring=56d364&amp;fire=56d364&amp;currStreakLabel=56d364&amp;sideLabels=e6edf3&amp;currStreakNum=e6edf3&amp;sideNums=e6edf3&amp;dates=8b949e" alt="GitHub contribution streak">
 </p>
-
-I am an Electrical and Electronics Engineering student developing sensor-driven embedded systems, industrial monitoring prototypes and energy-management simulations. My focus is on clear firmware, practical circuit design, control logic and reproducible engineering documentation.
+<p align="center"><img width="80%" src="https://github-readme-stats.vercel.app/api?username=sivashaoo&amp;show_icons=true&amp;bg_color=0d1117&amp;title_color=56d364&amp;icon_color=56d364&amp;text_color=e6edf3&amp;border_color=30363d" alt="GitHub statistics"></p>
 
 ## Featured engineering projects
 
@@ -58,9 +56,5 @@ MATLAB/Simulink modeling of thermal dynamics, solar generation, battery state of
 
 The repositories include educational prototypes and simulations. Updated firmware is not necessarily compiled or hardware-validated; consult each project's README for its actual status. No medical or automotive safety certification is claimed.
 
-## GitHub activity
 
-[Contribution history and repositories](https://github.com/sivashaoo)
-
----
-**Sivasahoo.N** · Electrical & Electronics Engineering · Embedded Systems & IoT
+[View all repositories and contribution history](https://github.com/sivashaoo?tab=repositories)
