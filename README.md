@@ -1,120 +1,66 @@
-# Hi there, I'm **Sivasahoo.N** 👋
-
-### Electrical & Electronics Engineering Student | Embedded Systems • IoT • Hardware Prototyping
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&lines=Building+real-world+embedded+%26+IoT+solutions;ESP32+%7C+Arduino+%7C+Sensors+%7C+MATLAB;From+idea+%E2%86%92+prototype+%E2%86%92+documented+system" />
-</p>
+# Sivasahoo.N
+### Electrical & Electronics Engineering | Embedded Systems · IoT · Automation
 
 <p align="center">
-  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" />
-  <img src="https://img.shields.io/badge/Embedded_C-007ACC?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white" />
-  <img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white" />
-  <img src="https://img.shields.io/badge/IoT-00A896?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/MATLAB-orange?style=for-the-badge&logo=mathworks&logoColor=white" />
-  <img src="https://img.shields.io/badge/Raspberry_Pi-C51A4A?style=for-the-badge&logo=raspberrypi&logoColor=white" />
+<img src="https://img.shields.io/badge/ESP32-Embedded-16875d?style=flat-square&logo=espressif" alt="ESP32">
+<img src="https://img.shields.io/badge/Arduino-Firmware-16875d?style=flat-square&logo=arduino" alt="Arduino">
+<img src="https://img.shields.io/badge/C%2FC%2B%2B-Programming-16875d?style=flat-square" alt="C and C++">
+<img src="https://img.shields.io/badge/MATLAB-Simulink-16875d?style=flat-square" alt="MATLAB">
 </p>
 
-<p align="center">
-  <b>I turn electrical engineering concepts into working, well-documented hardware + firmware systems.</b><br>
-  Focused on sensor interfacing, industrial monitoring, automation, and practical IoT prototypes.
-</p>
+I am an Electrical and Electronics Engineering student developing sensor-driven embedded systems, industrial monitoring prototypes and energy-management simulations. My focus is on clear firmware, practical circuit design, control logic and reproducible engineering documentation.
+
+## Featured engineering projects
+
+| Project | Engineering focus |
+| --- | --- |
+| [Machine Health Monitoring](https://github.com/sivashaoo/machine-health-monitoring) | ESP32, vibration and temperature monitoring, TFT visualization |
+| [Transformer Health Monitoring](https://github.com/sivashaoo/transformer-health-monitoring) | Bench/demo sensing, fault logic and protection concepts |
+| [MineGuard Vehicle Safety](https://github.com/sivashaoo/mine-vehicle-safety) | Browser-based low-visibility safety simulation |
+| [Smart Waste Segregation](https://github.com/sivashaoo/smart-waste-segregation) | Arduino, sensor classification, stepper and servo control |
+| [Automated Irrigation](https://github.com/sivashaoo/soil-monitoring-automated-irrigation) | Soil moisture, pump control and water-level interlock |
+| [Smart Retail Inventory](https://github.com/sivashaoo/smart-retail-inventory) | ESP32, HX711, weight-based stock estimation |
+
+## Additional projects
+
+| Repository | Focus |
+| --- | --- |
+| [Connected Vehicle Diagnostics](https://github.com/sivashaoo/connected-vehicle-diagnostics) | Bench temperature diagnostics and serial fault logging |
+| [Sensor Failure and Maintenance](https://github.com/sivashaoo/sensor-failure-maintenance) | Analog condition monitoring and trend indicators |
+| [Wearable Vital Sign Monitoring](https://github.com/sivashaoo/wearable-vital-sign-sleep-monitoring) | Experimental optical pulse and motion sensing |
+| [ESP32 Dino Game](https://github.com/sivashaoo/esp32-dino-game) | Embedded graphics and interactive firmware |
+
+[Browse all repositories](https://github.com/sivashaoo?tab=repositories)
+
+## Technical toolkit
+
+| Area | Technologies |
+| --- | --- |
+| Firmware | C, C++, Arduino IDE |
+| Platforms | ESP32, ESP8266, Arduino Uno, STM32, Raspberry Pi |
+| Interfaces | I2C, SPI, UART, Wi-Fi |
+| Sensing | MPU6050, DHT, DS18B20, HX711, ultrasonic and analog sensors |
+| IoT | ThingSpeak, Blynk |
+| Engineering | MATLAB/Simulink, hysteresis control, sensor calibration, circuit documentation |
+
+## Current engineering project
+
+**Solar Power Smart Mini Cold Storage System for Fresh Vegetables**
+
+MATLAB/Simulink modeling of thermal dynamics, solar generation, battery state of charge, cooling control and grid backup. Simulation development and validation are ongoing.
+
+## Engineering practice
+
+- Define requirements and hardware constraints.
+- Document firmware, wiring and calibration procedures.
+- Separate simulated results from measured hardware evidence.
+- Identify safety limitations and test before deployment.
+
+The repositories include educational prototypes and simulations. Updated firmware is not necessarily compiled or hardware-validated; consult each project's README for its actual status. No medical or automotive safety certification is claimed.
+
+## GitHub activity
+
+[Contribution history and repositories](https://github.com/sivashaoo)
 
 ---
-
-### 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sivashaoo&show_icons=true&theme=radical&hide_border=true&count_private=true" height="160" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=sivashaoo&theme=radical&hide_border=true" height="160" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sivashaoo&layout=compact&theme=radical&hide_border=true" height="160" />
-</p>
-
----
-
-### 🛠️ Technical Skills
-
-**Programming & Firmware**  
-`C` • `Embedded C` • `Arduino IDE` • `MATLAB / Simulink`
-
-**Microcontrollers & Boards**  
-`ESP32` • `Arduino` • `Raspberry Pi`
-
-**Communication & Sensors**  
-`Wi-Fi` • `MQTT` • `Blynk` • `I2C` • `SPI` • `Ultrasonic` • `IMU (MPU6050)` • `DHT` • `DS18B20` • `Load Cells`
-
-**Electrical Engineering Focus**  
-- Equipment & transformer health monitoring  
-- Industrial safety & low-visibility sensing  
-- Condition monitoring (vibration + temperature)  
-- Automation, relay control & threshold systems  
-- Power systems monitoring concepts  
-- Clean hardware documentation & safety awareness
-
----
-
-### 🚀 Featured Projects
-
-| Project | Description | Type | Link |
-|---------|-------------|------|------|
-| **ESP32 Air Mouse** | Motion-controlled cursor using IMU – fun, practical, and great demo | Mini | [mini-projects](https://github.com/sivashaoo/mini-projects/tree/main/esp32-air-mouse) |
-| **Machine Health Monitoring** | ESP32 + vibration + temperature sensing with alerts | Major | [major-projects-](https://github.com/sivashaoo/major-projects-/tree/main/machine-health-monitoring) |
-| **Transformer Health Monitoring** | Concept & monitoring approach for electrical equipment | Major | [major-projects-](https://github.com/sivashaoo/major-projects-/tree/main/transformer-health-monitoring) |
-| **Mine Vehicle Safety** | Low-visibility industrial safety sensing system | Major | [major-projects-](https://github.com/sivashaoo/major-projects-/tree/main/mine-vehicle-safety) |
-| **Smart Waste Segregation** | Sensor-driven sorting & automation prototype | Major | [major-projects-](https://github.com/sivashaoo/major-projects-/tree/main/SMART-WASTE-SEGREGATION) |
-| **ESP32 Dino Game** | Embedded OLED game – great for learning display + input | Mini | [mini-projects](https://github.com/sivashaoo/mini-projects/tree/main/esp32-dino-game) |
-| **Smart Parking & Waste** | Ultrasonic occupancy + bin fill-level demonstrators | Mini | [mini-projects](https://github.com/sivashaoo/mini-projects) |
-
----
-
-### 📁 Portfolio Repositories
-
-- **[mini-projects](https://github.com/sivashaoo/mini-projects)** → Practical ESP32 / Arduino / sensor projects with full hardware notes & firmware  
-- **[major-projects-](https://github.com/sivashaoo/major-projects-)** → Larger Electrical & Electronics Engineering systems (monitoring, safety, automation, industrial IoT)
-
----
-
-### 🧠 Engineering Approach
-
-Every project follows a clear process:
-
-1. **Define** the problem, constraints, and safety requirements  
-2. **Design** sensing + control architecture  
-3. **Build & document** readable firmware + wiring  
-4. **Test, calibrate & record** limitations honestly  
-5. **Iterate** and clearly separate “working now” from “planned next”
-
-I believe good engineering is not just making it work — it’s making it understandable, safe, and honest about its current scope.
-
----
-
-### 🎯 Current Focus
-
-- Strengthening documentation + real test evidence on key projects  
-- Deeper ESP32-based monitoring & automation systems  
-- Electrical equipment health monitoring concepts  
-- Packaging projects cleanly for interviews and industry applications
-
----
-
-### 🤝 Let's Connect
-
-I'm always open to collaboration, feedback, or interesting embedded/IoT challenges.
-
-<p align="center">
-  <a href="https://github.com/sivashaoo">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=sivashaoo&style=flat-square&color=blue" alt="Profile views" />
-</p>
-
-<p align="center">
-  <b>Engineering ideas into practical, well-documented solutions.</b>
-</p>
+**Sivasahoo.N** · Electrical & Electronics Engineering · Embedded Systems & IoT
