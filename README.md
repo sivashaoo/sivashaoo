@@ -1,67 +1,67 @@
-<p align="center"><img src="./assets/terminal-profile.svg" alt="Sivasahoo.N — Electrical and Electronics Engineering, embedded systems and IoT technical profile" width="850"></p>
+<div align="center">
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:064e3b,50:0891b2,100:1e3a8a&text=Sivasahoo.N&fontColor=ffffff&fontSize=48&fontAlignY=38&desc=Embedded%20Systems%20%7C%20IoT%20%7C%20Electrical%20Engineering&descSize=16&descAlignY=62" alt="Sivasahoo.N — Embedded Systems, IoT and Electrical Engineering">
 
-<p align="center">
-<img src="https://img.shields.io/badge/ESP32-Embedded-0891b2?style=for-the-badge&logo=espressif&logoColor=white" alt="ESP32">
-<img src="https://img.shields.io/badge/Arduino-Firmware-059669?style=for-the-badge&logo=arduino&logoColor=white" alt="Arduino">
-<img src="https://img.shields.io/badge/STM32-MCU-7c3aed?style=for-the-badge&logo=stmicroelectronics&logoColor=white" alt="STM32">
-<img src="https://img.shields.io/badge/MATLAB-Simulink-d97706?style=for-the-badge" alt="MATLAB">
-</p>
+[![Projects](https://img.shields.io/badge/Explore-Projects-059669?style=for-the-badge&logo=github)](https://github.com/sivashaoo?tab=repositories)
+[![GitHub](https://img.shields.io/badge/GitHub-sivashaoo-0369a1?style=for-the-badge&logo=github)](https://github.com/sivashaoo)
+</div>
 
-## GitHub statistics
+## About me
 
-<p align="center">
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sivashaoo&amp;layout=compact&amp;bg_color=0d1117&amp;title_color=38bdf8&amp;text_color=e6edf3&amp;border_color=30363d" alt="Most used languages">
-<img width="48%" src="https://streak-stats.demolab.com/?user=sivashaoo&amp;background=0d1117&amp;border=30363d&amp;ring=22d3ee&amp;fire=fbbf24&amp;currStreakLabel=34d399&amp;sideLabels=e6edf3&amp;currStreakNum=e6edf3&amp;sideNums=e6edf3&amp;dates=8b949e" alt="GitHub contribution streak">
-</p>
-<p align="center"><img width="80%" src="https://github-readme-stats.vercel.app/api?username=sivashaoo&amp;show_icons=true&amp;bg_color=0d1117&amp;title_color=38bdf8&amp;icon_color=a78bfa&amp;text_color=e6edf3&amp;border_color=30363d" alt="GitHub statistics"></p>
+Electrical and Electronics Engineering student focused on embedded firmware, connected devices and intelligent control systems. I explore practical engineering problems through microcontroller prototypes, sensor integration and MATLAB/Simulink modeling.
 
-## Featured engineering projects
+**Focus areas:** Embedded systems · Industrial IoT · Automation · Energy management
+
+## Featured projects
 
 | Project | Engineering focus |
-| --- | --- |
-| [Machine Health Monitoring](https://github.com/sivashaoo/machine-health-monitoring) | ESP32, vibration and temperature monitoring, TFT visualization |
-| [Transformer Health Monitoring](https://github.com/sivashaoo/transformer-health-monitoring) | Bench/demo sensing, fault logic and protection concepts |
-| [MineGuard Vehicle Safety](https://github.com/sivashaoo/mine-vehicle-safety) | Browser-based low-visibility safety simulation |
-| [Smart Waste Segregation](https://github.com/sivashaoo/smart-waste-segregation) | Arduino, sensor classification, stepper and servo control |
-| [Automated Irrigation](https://github.com/sivashaoo/soil-monitoring-automated-irrigation) | Soil moisture, pump control and water-level interlock |
-| [Smart Retail Inventory](https://github.com/sivashaoo/smart-retail-inventory) | ESP32, HX711, weight-based stock estimation |
-
-## Additional projects
-
-| Repository | Focus |
-| --- | --- |
-| [Connected Vehicle Diagnostics](https://github.com/sivashaoo/connected-vehicle-diagnostics) | Bench temperature diagnostics and serial fault logging |
-| [Sensor Failure and Maintenance](https://github.com/sivashaoo/sensor-failure-maintenance) | Analog condition monitoring and trend indicators |
-| [Wearable Vital Sign Monitoring](https://github.com/sivashaoo/wearable-vital-sign-sleep-monitoring) | Experimental optical pulse and motion sensing |
+| :--- | :--- |
+| [Transformer Health Monitoring](https://github.com/sivashaoo/transformer-health-monitoring) | Sensor integration, monitoring and protection concepts |
+| [MineGuard Vehicle Safety](https://github.com/sivashaoo/mine-vehicle-safety) | Browser-based low-visibility vehicle safety simulation |
+| [Smart City Monitoring](https://github.com/sivashaoo/smart-city-monitoring) | Connected urban monitoring |
+| [Environment Monitoring](https://github.com/sivashaoo/environment-monitoring) | Environmental sensing and telemetry |
+| [ESP32 Air Mouse](https://github.com/sivashaoo/Air_mouse) | Motion-based embedded input device |
 | [ESP32 Dino Game](https://github.com/sivashaoo/esp32-dino-game) | Embedded graphics and interactive firmware |
 
-[Browse all repositories](https://github.com/sivashaoo?tab=repositories)
+[Explore the complete project collection →](https://github.com/sivashaoo?tab=repositories)
 
 ## Technical toolkit
 
-| Area | Technologies |
-| --- | --- |
-| Firmware | C, C++, Arduino IDE |
-| Platforms | ESP32, ESP8266, Arduino Uno, STM32, Raspberry Pi |
-| Interfaces | I2C, SPI, UART, Wi-Fi |
-| Sensing | MPU6050, DHT, DS18B20, HX711, ultrasonic and analog sensors |
-| IoT | ThingSpeak, Blynk |
-| Engineering | MATLAB/Simulink, hysteresis control, sensor calibration, circuit documentation |
+<p>
+<img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white" alt="ESP32">
+<img src="https://img.shields.io/badge/Arduino-00878F?style=for-the-badge&logo=arduino&logoColor=white" alt="Arduino">
+<img src="https://img.shields.io/badge/STM32-03234B?style=for-the-badge&logo=stmicroelectronics&logoColor=white" alt="STM32">
+<img src="https://img.shields.io/badge/Raspberry_Pi-A22846?style=for-the-badge&logo=raspberrypi&logoColor=white" alt="Raspberry Pi">
+<img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C">
+<img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++">
+<img src="https://img.shields.io/badge/MATLAB%20%2F%20Simulink-D97706?style=for-the-badge" alt="MATLAB and Simulink">
+<img src="https://img.shields.io/badge/ThingSpeak-0284C7?style=for-the-badge" alt="ThingSpeak">
+<img src="https://img.shields.io/badge/Blynk-16A34A?style=for-the-badge" alt="Blynk">
+</p>
 
-## Current engineering project
+| Domain | Tools and concepts |
+| :--- | :--- |
+| Firmware | C/C++, Arduino IDE, ESP8266 |
+| Communication | I2C, SPI, UART, Wi-Fi |
+| Instrumentation | MPU6050, DHT, DS18B20, HX711, ultrasonic sensors |
+| Control & simulation | Thermal modeling, hysteresis control, battery SOC, energy management |
+
+## Current engineering work
 
 **Solar Power Smart Mini Cold Storage System for Fresh Vegetables**
 
-MATLAB/Simulink modeling of thermal dynamics, solar generation, battery state of charge, cooling control and grid backup. Simulation development and validation are ongoing.
+A MATLAB/Simulink project exploring solar-powered refrigeration, thermal dynamics, battery storage, automatic cooling control and grid backup. Simulation development and validation are ongoing.
 
-## Engineering practice
+## GitHub activity
 
-- Define requirements and hardware constraints.
-- Document firmware, wiring and calibration procedures.
-- Separate simulated results from measured hardware evidence.
-- Identify safety limitations and test before deployment.
+<p align="center">
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=sivashaoo&amp;show_icons=true&amp;theme=github_dark&amp;hide_border=true&amp;title_color=34d399&amp;icon_color=22d3ee" alt="GitHub statistics">
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sivashaoo&amp;layout=compact&amp;theme=github_dark&amp;hide_border=true&amp;title_color=34d399" alt="Repository language distribution">
+</p>
 
-The repositories include educational prototypes and simulations. Updated firmware is not necessarily compiled or hardware-validated; consult each project's README for its actual status. No medical or automotive safety certification is claimed.
+## Engineering standards
 
+My project documentation aims to distinguish simulation from measured results, explain wiring and calibration, and identify safety limitations. Repositories contain educational prototypes; firmware compilation and hardware validation must be checked individually. No industrial, automotive or medical certification is claimed.
 
-[View all repositories and contribution history](https://github.com/sivashaoo?tab=repositories)
+<div align="center">
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:064e3b,50:0891b2,100:1e3a8a" alt="">
+</div>
