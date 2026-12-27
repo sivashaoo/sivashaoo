@@ -1,12 +1,19 @@
 <p align="center"><img src="./assets/terminal-profile.svg" alt="Sivasahoo.N — Electrical and Electronics Engineering, embedded systems and IoT technical profile" width="850"></p>
 
+<p align="center">
+<img src="https://img.shields.io/badge/ESP32-Embedded-0891b2?style=for-the-badge&logo=espressif&logoColor=white" alt="ESP32">
+<img src="https://img.shields.io/badge/Arduino-Firmware-059669?style=for-the-badge&logo=arduino&logoColor=white" alt="Arduino">
+<img src="https://img.shields.io/badge/STM32-MCU-7c3aed?style=for-the-badge&logo=stmicroelectronics&logoColor=white" alt="STM32">
+<img src="https://img.shields.io/badge/MATLAB-Simulink-d97706?style=for-the-badge" alt="MATLAB">
+</p>
+
 ## GitHub statistics
 
 <p align="center">
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sivashaoo&amp;layout=compact&amp;bg_color=0d1117&amp;title_color=56d364&amp;text_color=e6edf3&amp;border_color=30363d" alt="Most used languages">
-<img width="48%" src="https://streak-stats.demolab.com/?user=sivashaoo&amp;background=0d1117&amp;border=30363d&amp;ring=56d364&amp;fire=56d364&amp;currStreakLabel=56d364&amp;sideLabels=e6edf3&amp;currStreakNum=e6edf3&amp;sideNums=e6edf3&amp;dates=8b949e" alt="GitHub contribution streak">
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sivashaoo&amp;layout=compact&amp;bg_color=0d1117&amp;title_color=38bdf8&amp;text_color=e6edf3&amp;border_color=30363d" alt="Most used languages">
+<img width="48%" src="https://streak-stats.demolab.com/?user=sivashaoo&amp;background=0d1117&amp;border=30363d&amp;ring=22d3ee&amp;fire=fbbf24&amp;currStreakLabel=34d399&amp;sideLabels=e6edf3&amp;currStreakNum=e6edf3&amp;sideNums=e6edf3&amp;dates=8b949e" alt="GitHub contribution streak">
 </p>
-<p align="center"><img width="80%" src="https://github-readme-stats.vercel.app/api?username=sivashaoo&amp;show_icons=true&amp;bg_color=0d1117&amp;title_color=56d364&amp;icon_color=56d364&amp;text_color=e6edf3&amp;border_color=30363d" alt="GitHub statistics"></p>
+<p align="center"><img width="80%" src="https://github-readme-stats.vercel.app/api?username=sivashaoo&amp;show_icons=true&amp;bg_color=0d1117&amp;title_color=38bdf8&amp;icon_color=a78bfa&amp;text_color=e6edf3&amp;border_color=30363d" alt="GitHub statistics"></p>
 
 ## Featured engineering projects
 
