@@ -11,17 +11,29 @@
 
 <p align="center">
   <a href="https://github.com/sivashaoo#js-contribution-activity-description">
-    <img width="920" src="./assets/sivasahoo-green-stats.svg" alt="GitHub activity: primary languages, contribution streak and GitHub statistics, snapshot 27 Dec 2026">
+    <img width="920" src="./assets/sivasahoo-green-stats.svg" alt="GitHub activity: primary languages, contribution streak and GitHub statistics, snapshot 30 Dec 2026">
   </a>
 </p>
 
-*Snapshot from GitHub on 27 Dec 2026. Language distribution is based on each public code repository's primary language, not source-code bytes. [View current GitHub activity](https://github.com/sivashaoo#js-contribution-activity-description).*
+**24 engineering projects** · 25 public repositories · 118 contributions in the last year · 4-day contribution streak
+
+*Verified GitHub snapshot, 30 Dec 2026, before this profile refresh. Language distribution is by primary language of each project repository, not source-code bytes. December commit count covers commits in public owned repositories; contributions and streaks are based on GitHub’s public contribution calendar. [View current GitHub activity](https://github.com/sivashaoo#js-contribution-activity-description).*
 
 ## About me
 
 Electrical and Electronics Engineering student focused on embedded firmware, connected devices and intelligent control systems. I explore practical engineering problems through microcontroller prototypes, sensor integration and MATLAB/Simulink modeling.
 
 **Focus:** Embedded systems · Industrial IoT · Automation · Energy management
+
+## Recent industrial and embedded prototypes
+
+| Project | Engineering focus |
+| :--- | :--- |
+| [ESP32 I2C Sensor Identity Fixture](https://github.com/sivashaoo/esp32-i2c-sensor-identity-fixture) | Sensor identity inspection and commissioning |
+| [STM32 Preventive Maintenance Hour Meter](https://github.com/sivashaoo/stm32-maintenance-hour-meter) | Persistent runtime and service interval tracking |
+| [ESP32 Fixture Dwell-Time HMI](https://github.com/sivashaoo/esp32-fixture-dwell-hmi) | TFT operator interface and hold-time monitoring |
+| [STM32 Encoder Direction & Index Verifier](https://github.com/sivashaoo/stm32-encoder-direction-verifier) | Quadrature decoding and index verification |
+| [ESP32 Modbus RTU Telemetry Node](https://github.com/sivashaoo/esp32-modbus-telemetry-node) | RS-485 fieldbus telemetry and diagnostics |
 
 ## Featured engineering projects
 
@@ -46,14 +58,14 @@ Electrical and Electronics Engineering student focused on embedded firmware, con
 | Microcontrollers | ESP32, ESP8266, Arduino, STM32 |
 | Computing platforms | Raspberry Pi |
 | Firmware & software | C/C++, Python, Arduino IDE |
-| Communication | I2C, SPI, UART, Wi-Fi |
+| Communication | I2C, SPI, UART, Wi-Fi, RS-485 / Modbus RTU |
 | Instrumentation | MPU6050, DHT, DS18B20, HX711, ultrasonic sensors |
 | IoT | ThingSpeak, Blynk |
 | Control & simulation | MATLAB/Simulink, thermal modeling, hysteresis, battery SOC, energy management |
 
 ## Current engineering work
 
-**Solar Power Smart Mini Cold Storage System for Fresh Vegetables**
+**Solar-Powered Smart Mini Cold Storage System for Fresh Vegetables in North Eastern Region (NER)**
 
 A MATLAB/Simulink project exploring solar-powered refrigeration, thermal dynamics, battery storage, automatic cooling control and grid backup. Simulation development and validation are ongoing.
 
