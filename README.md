@@ -11,7 +11,7 @@
 
 <p align="center">
   <a href="https://github.com/sivashaoo#js-contribution-activity-description">
-    <img width="920" src="./assets/sivasahoo-green-stats.svg" alt="GitHub activity: primary languages, contribution streak and GitHub statistics, snapshot 30 Dec 2026">
+    <img width="920" src="./assets/sivasahoo-green-stats-2026-12-30.svg" alt="GitHub activity: primary languages, contribution streak and GitHub statistics, snapshot 30 Dec 2026">
   </a>
 </p>
 
