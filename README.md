@@ -11,13 +11,13 @@
 
 <p align="center">
   <a href="https://github.com/sivashaoo#js-contribution-activity-description">
-    <img width="920" src="./assets/sivasahoo-green-stats-2026-12-30.svg" alt="GitHub activity: primary languages, contribution streak and GitHub statistics, snapshot 30 Dec 2026">
+    <img width="920" src="./assets/sivasahoo-green-stats-2026-12-31.svg" alt="GitHub activity: primary languages, contribution streak and GitHub statistics, snapshot 31 Dec 2026">
   </a>
 </p>
 
-**24 engineering projects** · 25 public repositories · 118 contributions in the last year · 4-day contribution streak
+**25 engineering projects** · 26 public repositories · 122 contributions in the last year · 5-day contribution streak
 
-*Verified GitHub snapshot, 30 Dec 2026, before this profile refresh. Language distribution is by primary language of each project repository, not source-code bytes. December commit count covers commits in public owned repositories; contributions and streaks are based on GitHub’s public contribution calendar. [View current GitHub activity](https://github.com/sivashaoo#js-contribution-activity-description).*
+*Verified GitHub snapshot, 31 Dec 2026, before this profile refresh. Language distribution covers 24 project repositories with a GitHub-classified primary language, not source-code bytes; the new model-only Simulink project has no primary language classification yet. December commit count covers commits in public owned repositories; contributions and streaks are based on GitHub’s public contribution calendar. [View current GitHub activity](https://github.com/sivashaoo#js-contribution-activity-description).*
 
 ## About me
 
@@ -65,7 +65,7 @@ Electrical and Electronics Engineering student focused on embedded firmware, con
 
 ## Current engineering work
 
-**Solar-Powered Smart Mini Cold Storage System for Fresh Vegetables in North Eastern Region (NER)**
+**[Solar-Powered Smart Mini Cold Storage System for Fresh Vegetables in North Eastern Region (NER)](https://github.com/sivashaoo/solar-powered-smart-cold-storage-ner)**
 
 A MATLAB/Simulink project exploring solar-powered refrigeration, thermal dynamics, battery storage, automatic cooling control and grid backup. Simulation development and validation are ongoing.
 
