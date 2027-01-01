@@ -11,13 +11,13 @@
 
 <p align="center">
   <a href="https://github.com/sivashaoo#js-contribution-activity-description">
-    <img width="920" src="./assets/sivasahoo-green-stats-2026-12-31.svg" alt="GitHub activity: primary languages, contribution streak and GitHub statistics, snapshot 31 Dec 2026">
+    <img width="920" src="./assets/sivasahoo-green-stats-2027-01-01.svg" alt="GitHub activity: primary languages, contribution streak and GitHub statistics, snapshot 1 Jan 2027">
   </a>
 </p>
 
-**25 engineering projects** · 26 public repositories · 122 contributions in the last year · 5-day contribution streak
+**26 engineering projects** · 27 public repositories · 127 contributions in the last year · 6-day contribution streak
 
-*Verified GitHub snapshot, 31 Dec 2026, before this profile refresh. Language distribution covers 24 project repositories with a GitHub-classified primary language, not source-code bytes; the new model-only Simulink project has no primary language classification yet. December commit count covers commits in public owned repositories; contributions and streaks are based on GitHub’s public contribution calendar. [View current GitHub activity](https://github.com/sivashaoo#js-contribution-activity-description).*
+*Verified GitHub snapshot, 1 Jan 2027, before this profile refresh. Language distribution covers 25 project repositories with a GitHub-classified primary language, not source-code bytes; the new model-only Simulink project has no primary language classification yet. January commit count covers commits in public owned repositories; contributions and streaks are based on GitHub’s public contribution calendar. [View current GitHub activity](https://github.com/sivashaoo#js-contribution-activity-description).*
 
 ## About me
 
@@ -29,6 +29,7 @@ Electrical and Electronics Engineering student focused on embedded firmware, con
 
 | Project | Engineering focus |
 | :--- | :--- |
+| [ESP8266 Wireless Link Commissioning Tool](https://github.com/sivashaoo/esp8266-wireless-link-commissioning) | Two-node ESP-NOW link diagnostics, sequence gaps and recovery |
 | [ESP32 I2C Sensor Identity Fixture](https://github.com/sivashaoo/esp32-i2c-sensor-identity-fixture) | Sensor identity inspection and commissioning |
 | [STM32 Preventive Maintenance Hour Meter](https://github.com/sivashaoo/stm32-maintenance-hour-meter) | Persistent runtime and service interval tracking |
 | [ESP32 Fixture Dwell-Time HMI](https://github.com/sivashaoo/esp32-fixture-dwell-hmi) | TFT operator interface and hold-time monitoring |
@@ -58,7 +59,7 @@ Electrical and Electronics Engineering student focused on embedded firmware, con
 | Microcontrollers | ESP32, ESP8266, Arduino, STM32 |
 | Computing platforms | Raspberry Pi |
 | Firmware & software | C/C++, Python, Arduino IDE |
-| Communication | I2C, SPI, UART, Wi-Fi, RS-485 / Modbus RTU |
+| Communication | I2C, SPI, UART, Wi-Fi, ESP-NOW, RS-485 / Modbus RTU |
 | Instrumentation | MPU6050, DHT, DS18B20, HX711, ultrasonic sensors |
 | IoT | ThingSpeak, Blynk |
 | Control & simulation | MATLAB/Simulink, thermal modeling, hysteresis, battery SOC, energy management |
