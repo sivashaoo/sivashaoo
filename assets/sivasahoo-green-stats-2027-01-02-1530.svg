@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="454" viewBox="0 0 920 454" role="img" aria-labelledby="title desc">
+<title id="title">Sivasahoo.N | GitHub activity dashboard</title>
+<desc id="desc">Snapshot taken January 2, 2027, afternoon IST, before this profile refresh. Of 26 project repositories with a GitHub-classified primary language, C++ 24, HTML 1, Python 1; the Simulink model-only project is not currently language-classified. Last-year public contribution total 137; current and longest streaks 7 days. 28 public repositories including the profile, 27 project repositories, 7 followers, and 11 commits in public repositories in January as of the snapshot.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0d1813"/><stop offset="1" stop-color="#0b1110"/></linearGradient><clipPath id="bar"><rect x="25" y="82" width="402" height="14" rx="7"/></clipPath></defs>
+<g font-family="system-ui, Segoe UI, Arial, sans-serif">
+  <rect x="1" y="1" width="450" height="216" rx="12" fill="url(#bg)" stroke="#294936" stroke-width="2"/>
+  <text x="25" y="38" fill="#5be69a" font-size="24" font-weight="700">Most Used Languages</text>
+  <text x="25" y="63" fill="#9bbda8" font-size="14">Primary language across 26 classified repos</text>
+  <g clip-path="url(#bar)"><rect x="25" y="82" width="371.08" height="14" fill="#49dd8e"/><rect x="396.08" y="82" width="15.46" height="14" fill="#218b62"/><rect x="411.54" y="82" width="15.46" height="14" fill="#9af3c2"/></g>
+  <g font-size="18" fill="#d6eadd">
+    <circle cx="35" cy="124" r="6" fill="#49dd8e"/><text x="52" y="130">C++</text><text x="426" y="130" text-anchor="end" font-weight="600">92.3%</text>
+    <circle cx="35" cy="155" r="6" fill="#218b62"/><text x="52" y="161">HTML</text><text x="426" y="161" text-anchor="end" font-weight="600">3.8%</text>
+    <circle cx="35" cy="185" r="6" fill="#9af3c2"/><text x="52" y="191">Python</text><text x="426" y="191" text-anchor="end" font-weight="600">3.8%</text>
+  </g>
+  <g transform="translate(468)">
+    <rect x="1" y="1" width="450" height="216" rx="12" fill="url(#bg)" stroke="#294936" stroke-width="2"/>
+    <text x="25" y="38" fill="#5be69a" font-size="24" font-weight="700">Contribution Streak</text>
+    <path d="M151 68V190M300 68V190" stroke="#294936"/>
+    <g text-anchor="middle">
+      <text x="77" y="118" font-size="30" fill="#d6eadd" font-weight="700">137</text>
+      <text x="77" y="145" font-size="14" fill="#9bbda8">Contributions</text>
+      <text x="77" y="166" font-size="12" fill="#749884">Last 12 months</text>
+      <circle cx="225" cy="109" r="38" fill="#102b1d" stroke="#4fe396" stroke-width="4"/>
+      <path d="M225 88C217 97 213 105 218 112C216 103 224 104 225 98C226 106 234 106 232 113C238 107 235 98 225 88Z" fill="#69e9a1" transform="translate(0 -25)"/>
+      <text x="225" y="121" font-size="32" fill="#d6eadd" font-weight="700">7</text>
+      <text x="225" y="168" font-size="15" font-weight="600" fill="#65eba1">Current streak</text>
+      <text x="225" y="187" font-size="12" fill="#749884">days</text>
+      <text x="375" y="118" font-size="30" fill="#d6eadd" font-weight="700">7</text>
+      <text x="375" y="145" font-size="14" fill="#9bbda8">Longest streak</text>
+      <text x="375" y="166" font-size="12" fill="#749884">days · last year</text>
+    </g>
+  </g>
+  <g transform="translate(0 234)">
+    <rect x="1" y="1" width="918" height="218" rx="12" fill="url(#bg)" stroke="#294936" stroke-width="2"/>
+    <text x="25" y="42" font-size="26" font-weight="700" fill="#5be69a">Sivasahoo.N | GitHub Statistics</text>
+    <g fill="#d6eadd" font-size="20">
+      <g stroke="#5be69a" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M28 69H40V89H28ZM28 84H40M42 70H47V90H35"/><path d="M38 112C42 112 45 109 45 105C45 101 42 98 38 98C34 98 31 101 31 105C31 109 34 112 38 112ZM28 126V123C28 118 32 116 38 116C44 116 48 118 48 123V126"/>
+        <path d="M29 145H47V161H29ZM29 150H47M34 142V148M42 142V148"/><circle cx="38" cy="182" r="10"/><path d="M38 175V182L43 185"/>
+      </g>
+      <text x="60" y="85">Public repositories</text><text x="483" y="85" text-anchor="end" font-weight="700">28</text>
+      <text x="60" y="119">Followers</text><text x="483" y="119" text-anchor="end" font-weight="700">7</text>
+      <text x="60" y="153">Project repositories</text><text x="483" y="153" text-anchor="end" font-weight="700">27</text>
+      <text x="60" y="188">Public repo commits in January</text><text x="483" y="188" text-anchor="end" font-weight="700">11</text>
+    </g>
+    <line x1="520" y1="62" x2="520" y2="192" stroke="#294936"/>
+    <circle cx="721" cy="125" r="62" fill="#11261b" stroke="#244b35" stroke-width="9"/>
+    <circle cx="721" cy="125" r="62" fill="none" stroke="#4fe396" stroke-width="9" stroke-dasharray="360 390" transform="rotate(-90 721 125)" stroke-linecap="round"/>
+    <text x="721" y="126" font-size="36" font-weight="700" fill="#d6eadd" text-anchor="middle">24/26</text>
+    <text x="721" y="148" font-size="13" fill="#a3eac1" text-anchor="middle">C++ repositories</text>
+    <text x="895" y="207" font-size="11" fill="#749884" text-anchor="end">SNAPSHOT / 02 JAN 2027 PM</text>
+  </g>
+</g>
+</svg>

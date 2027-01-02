@@ -11,13 +11,13 @@
 
 <p align="center">
   <a href="https://github.com/sivashaoo#js-contribution-activity-description">
-    <img width="920" src="./assets/sivasahoo-green-stats-2027-01-02.svg" alt="GitHub activity: primary languages, contribution streak and GitHub statistics, snapshot 2 Jan 2027">
+    <img width="920" src="./assets/sivasahoo-green-stats-2027-01-02-1530.svg" alt="GitHub activity: primary languages, contribution streak and GitHub statistics, snapshot 2 Jan 2027">
   </a>
 </p>
 
-**27 engineering projects** · 28 public repositories · 134 contributions in the last year · 7-day contribution streak
+**27 engineering projects** · 28 public repositories · 137 contributions in the last year · 7-day contribution streak
 
-*Verified GitHub snapshot, 2 Jan 2027, before this profile refresh. GitHub's public contribution graph may lag recent commits. Language distribution covers 26 project repositories with a GitHub-classified primary language, not source-code bytes; the new model-only Simulink project has no primary language classification yet. January commit count covers commits in public owned repositories; contributions and streaks are based on GitHub’s public contribution calendar. [View current GitHub activity](https://github.com/sivashaoo#js-contribution-activity-description).*
+*Verified GitHub snapshot, 2 Jan 2027 (afternoon IST), before this profile refresh. GitHub's public contribution graph may lag recent commits. Language distribution covers 26 project repositories with a GitHub-classified primary language, not source-code bytes; the new model-only Simulink project has no primary language classification yet. January commit count covers commits in public owned repositories; contributions and streaks are based on GitHub’s public contribution calendar. [View current GitHub activity](https://github.com/sivashaoo#js-contribution-activity-description).*
 
 ## About me
 
@@ -35,17 +35,18 @@ Explore the pinned prototypes for reproducible firmware, wiring guides and valid
 | [ESP8266 Wireless Link Commissioning Tool](https://github.com/sivashaoo/esp8266-wireless-link-commissioning) | Two-node ESP-NOW link diagnostics and recovery; both NodeMCU sketches compile |
 | [ESP32 I2C Sensor Identity Fixture](https://github.com/sivashaoo/esp32-i2c-sensor-identity-fixture) | Sensor identity inspection and commissioning |
 | [STM32 Preventive Maintenance Hour Meter](https://github.com/sivashaoo/stm32-maintenance-hour-meter) | Persistent runtime and service interval tracking |
-| [ESP32 Fixture Dwell-Time HMI](https://github.com/sivashaoo/esp32-fixture-dwell-hmi) | TFT operator interface and hold-time monitoring |
+| [ESP32 Fixture Dwell-Time HMI](https://github.com/sivashaoo/esp32-fixture-dwell-hmi) | TFT operator interface, rolling 10-cycle dwell analytics |
 | [STM32 Encoder Direction & Index Verifier](https://github.com/sivashaoo/stm32-encoder-direction-verifier) | Quadrature decoding and index verification |
 | [ESP32 Modbus RTU Telemetry Node](https://github.com/sivashaoo/esp32-modbus-telemetry-node) | RS-485 fieldbus telemetry and diagnostics |
 
 ### Recent firmware verification
 
+- [ESP32 Fixture Dwell-Time HMI](https://github.com/sivashaoo/esp32-fixture-dwell-hmi): rolling decision analytics added; ESP32 Dev Module target build and desktop checks passed (including timeout handling and window eviction).
 - [Arduino Cold-Chain Temperature Excursion Logger](https://github.com/sivashaoo/arduino-cold-chain-excursion-logger): demo and live builds passed on Uno; exposure and gap logic passed desktop checks.
 - [Arduino Production Batch Counter](https://github.com/sivashaoo/arduino-production-batch-counter): reset-edge firmware corrected, Arduino Uno target build passed, and five desktop regression cases passed.
 - [ESP8266 Wireless Link Commissioning Tool](https://github.com/sivashaoo/esp8266-wireless-link-commissioning): Beacon and Monitor both target-compiled with ESP8266 core 3.1.2; sequence-tracking logic passed desktop checks.
 
-Physical sensor and radio validation remain pending.
+Physical sensor, display, switch and radio validation remain pending.
 
 ## Featured engineering projects
 
