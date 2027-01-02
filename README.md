@@ -25,6 +25,8 @@ Electrical and Electronics Engineering student focused on embedded firmware, con
 
 **Focus:** Embedded systems · Industrial IoT · Automation · Energy management
 
+Explore the pinned prototypes for reproducible firmware, wiring guides and validation notes. If a project is useful, consider starring its repository or following for new engineering projects. Feedback and improvements are welcome through repository issues.
+
 ## Recent industrial and embedded prototypes
 
 | Project | Engineering focus |
